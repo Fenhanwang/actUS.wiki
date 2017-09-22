@@ -9,3 +9,5 @@
 Now, run the command **npm install** from directly inside the **myapp** folder. This will install **gulp.js** and a few handy tasks, such as **gulp-sass** and **gulp-minify-css**.
 
 5. Finally, in the **ionic.config.json** file, add the JavaScript property **"gulpStartupTasks": ["sass", "watch"]**
+
+[谷歌云盘细节链接](https://docs.google.com/document/d/1ifRDpswf_Slt6VKf9C1_RfWWfr86BalqFIJpQPpjC5I/edit#)
